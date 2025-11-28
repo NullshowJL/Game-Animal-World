@@ -100,7 +100,7 @@ An agent acts (moves) every update, but sensing and deciding occur at a lower fr
 
   - **Wander**: 无草可见时随机游走
 
-      			   Randomly move if no grass visible
+    ​                 Randomly move if no grass visible
 
 - 每个动作周期都会因衰老损失少量生命值，生命值 ≤ 0 时死亡
 
